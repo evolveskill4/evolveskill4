@@ -77,6 +77,7 @@ I write systems-engineer-level study blueprints, hands-on lab exercises, and pra
 - 🛡️ **[CompTIA Security+ (SY0-701) Notes](https://github.com/evolveskill4/comptia-security-sy0-701-prep-notes)**: Complete study blueprint, domain weightings, and preparation strategy.
 - 🌐 **[Cloud Architecture Docs](https://github.com/evolveskill4/cloud-architecture-docs)**: Enterprise cloud networking runbooks, multi-cloud architecture blueprints, and roadmaps.
 - 📚 **[IT Certification Study Resources](https://github.com/evolveskill4/it-certification-study-resources)**: Practical study resources and guidance for IT certification exams.
+-  ✅ [Pearson VUE OnVUE Exam Checklist](https://github.com/evolveskill4/pearson-vue-onvue-exam-checklist): Pre-exam setup and testing day checklist for online IT certification exams.
 
 ---
 
