@@ -61,6 +61,9 @@
   <a href="https://www.behance.net/evolveskill4" target="_blank">
     <img src="https://img.shields.io/badge/Behance-Visual_Guides-1769FF?style=flat-square&logo=behance&logoColor=white" height="28" style="vertical-align: middle;" />
   </a>
+<a href="https://www.crunchbase.com/organization/evolveskill" target="_blank">
+    <img src="https://img.shields.io/badge/Crunchbase-Company_Profile-0288D1?style=flat-square&logo=crunchbase&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
 </p>
 
 ---
