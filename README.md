@@ -64,6 +64,18 @@
 <a href="https://www.crunchbase.com/organization/evolveskill" target="_blank">
     <img src="https://img.shields.io/badge/Crunchbase-Company_Profile-0288D1?style=flat-square&logo=crunchbase&logoColor=white" height="28" style="vertical-align: middle;" />
   </a>
+  <a href="https://evolveskill.carrd.co/" target="_blank">
+    <img src="https://img.shields.io/badge/Carrd-Study_Hub-1D1D1F?style=flat-square&logo=carrd&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
+  <a href="https://daily.dev/evolveskill4" target="_blank">
+    <img src="https://img.shields.io/badge/daily.dev-Tech_Guides-CE3DF3?style=flat-square&logo=dailydev&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
+  <a href="https://trello.com/b/xnOixeG3/it-certification-study-roadmap-exam-prep-planner" target="_blank">
+    <img src="https://img.shields.io/badge/Trello-Study_Roadmap-0052CC?style=flat-square&logo=trello&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
+  <a href="https://flipboard.com/@evolveskill4/cloud-it-certification-study-guides-203it6t1y" target="_blank">
+    <img src="https://img.shields.io/badge/Flipboard-Certification_Magazine-E12828?style=flat-square&logo=flipboard&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
 </p>
 
 ---
