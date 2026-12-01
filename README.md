@@ -76,6 +76,9 @@
   <a href="https://flipboard.com/@evolveskill4/cloud-it-certification-study-guides-203it6t1y" target="_blank">
     <img src="https://img.shields.io/badge/Flipboard-Certification_Magazine-E12828?style=flat-square&logo=flipboard&logoColor=white" height="28" style="vertical-align: middle;" />
   </a>
+  <a href="https://sites.google.com/view/evolveskill-study-hub" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Sites-Study_Hub-4285F4?style=flat-square&logo=google&logoColor=white" height="28" style="vertical-align: middle;" />
+  </a>
 </p>
 
 ---
